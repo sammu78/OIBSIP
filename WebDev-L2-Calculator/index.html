@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator | OIBSIP WebDev Level 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="calculator-shell">
+    <section class="calculator" aria-label="Arithmetic Calculator">
+      <header class="calc-header">
+        <span class="calc-badge">OIBSIP &middot; L2</span>
+        <h1>Calculator</h1>
+      </header>
+
+      <div class="display-panel" role="region" aria-live="polite" aria-label="Calculator display">
+        <div class="expression-line" id="expressionDisplay"></div>
+        <div class="main-display" id="mainDisplay">0</div>
+      </div>
+
+      <div class="keypad" id="keypad">
+        <button type="button" class="key key-util" data-action="clear">C</button>
+        <button type="button" class="key key-util" data-action="backspace" aria-label="Delete last character">DEL</button>
+        <button type="button" class="key key-op" data-value="/" aria-label="Divide">&divide;</button>
+        <button type="button" class="key key-op" data-value="*" aria-label="Multiply">&times;</button>
+
+        <button type="button" class="key key-num" data-value="7">7</button>
+        <button type="button" class="key key-num" data-value="8">8</button>
+        <button type="button" class="key key-num" data-value="9">9</button>
+        <button type="button" class="key key-op" data-value="-" aria-label="Subtract">&minus;</button>
+
+        <button type="button" class="key key-num" data-value="4">4</button>
+        <button type="button" class="key key-num" data-value="5">5</button>
+        <button type="button" class="key key-num" data-value="6">6</button>
+        <button type="button" class="key key-op" data-value="+" aria-label="Add">+</button>
+
+        <button type="button" class="key key-num" data-value="1">1</button>
+        <button type="button" class="key key-num" data-value="2">2</button>
+        <button type="button" class="key key-num" data-value="3">3</button>
+        <button type="button" class="key key-eq" data-action="equals" aria-label="Equals">=</button>
+
+        <button type="button" class="key key-num key-zero" data-value="0">0</button>
+        <button type="button" class="key key-num" data-value=".">.</button>
+      </div>
+
+      <p class="keyboard-hint">Keyboard supported: 0&ndash;9, + &minus; * /, Enter, Backspace, Esc</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

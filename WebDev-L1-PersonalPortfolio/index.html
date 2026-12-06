@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sameer | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#profile" class="logo">Sameer<span>.dev</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Portfolio navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-pill">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Profile / Hero Section -->
+    <section id="profile" class="hero">
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <span class="badge">Web Development &amp; Designing Intern &middot; OASIS INFOBYTE</span>
+          <h1>Hi, I&rsquo;m <span class="highlight">Sameer</span>.</h1>
+          <p class="role-title">Front-End &amp; Aspiring Full-Stack Web Developer</p>
+          <p class="hero-summary">
+            I design and build accessible, responsive web interfaces with clean semantic HTML,
+            modern CSS layouts, and interactive vanilla JavaScript.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrap">
+          <div class="avatar-card">
+            <svg viewBox="0 0 240 240" class="avatar-svg" role="img" aria-label="Developer avatar illustration">
+              <defs>
+                <linearGradient id="avatarBg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0f766e" />
+                  <stop offset="100%" stop-color="#134e4a" />
+                </linearGradient>
+              </defs>
+              <rect width="240" height="240" rx="28" fill="url(#avatarBg)" />
+              <circle cx="120" cy="92" r="40" fill="#fde68a" />
+              <path d="M52 214 C56 164 84 146 120 146 C156 146 184 164 188 214 Z" fill="#f8fafc" />
+              <path d="M84 82 C88 54 152 54 156 82 C146 70 94 70 84 82 Z" fill="#0f172a" />
+              <circle cx="106" cy="94" r="4" fill="#0f172a" />
+              <circle cx="134" cy="94" r="4" fill="#0f172a" />
+              <path d="M108 110 Q120 120 132 110" stroke="#0f172a" stroke-width="3.5" fill="none" stroke-linecap="round" />
+            </svg>
+            <div class="avatar-status">
+              <span class="status-dot"></span>
+              Open to Web Dev Opportunities
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 / About Me</span>
+          <h2>Passionate About Turning Ideas Into Interactive Web Experiences</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            I am an engineering student and web development enthusiast focused on crafting responsive,
+            user-friendly digital products. My work bridges visual clarity with solid front-end fundamentals,
+            ensuring every page performs smoothly across desktop and mobile devices.
+          </p>
+          <p>
+            During the Oasis Infobyte SIP internship, I have built a collection of practical browser applications—from
+            editorial landing pages and temperature utilities to interactive calculators and authentication flows—while
+            continuously sharpening my JavaScript and UI engineering skills.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 / Technical Skills</span>
+          <h2>Tools &amp; Technologies I Work With</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>HTML5</h3>
+            <p>Semantic markup, accessible landmarks, forms, and SEO-friendly document structure.</p>
+          </div>
+          <div class="skill-card">
+            <h3>CSS3</h3>
+            <p>Flexbox, CSS Grid, responsive media queries, custom properties, and clean animations.</p>
+          </div>
+          <div class="skill-card">
+            <h3>JavaScript (ES6+)</h3>
+            <p>DOM manipulation, event delegation, Web Crypto API, input validation, and localStorage.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Responsive Design</h3>
+            <p>Mobile-first layouts tested across viewports for zero overflow or element overlap.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control, structured repositories, documentation, and collaborative workflows.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Python &amp; Node.js</h3>
+            <p>Scripting, REST API fundamentals, and problem solving for backend integrations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 / Featured Projects</span>
+          <h2>Selected Work</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">HTML5 &middot; CSS3</span>
+              <h3>RoastCraft Landing Page</h3>
+              <p>
+                A responsive specialty coffee brand landing page featuring a sticky navigation bar,
+                custom SVG hero artwork, roast menu cards, and testimonials without JavaScript.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/your-username/OIBSIP/tree/main/WebDev-L1-LandingPage" target="_blank" rel="noopener noreferrer">
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">HTML5 &middot; CSS3 &middot; JavaScript</span>
+              <h3>Precision Temperature Converter</h3>
+              <p>
+                Interactive converter supporting Celsius, Fahrenheit, and Kelvin with strict input
+                validation, absolute zero guards, and simultaneous multi-unit output cards.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/your-username/OIBSIP/tree/main/WebDev-L1-TemperatureConverter" target="_blank" rel="noopener noreferrer">
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">CSS Grid &middot; Vanilla JS</span>
+              <h3>Expression Calculator App</h3>
+              <p>
+                Browser calculator built with CSS Grid and custom expression parsing (no <code>eval()</code>),
+                supporting operator chaining, keyboard input, and division-by-zero protection.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/your-username/OIBSIP/tree/main/WebDev-L2-Calculator" target="_blank" rel="noopener noreferrer">
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">JavaScript &middot; localStorage</span>
+              <h3>TaskFlow To-Do Web App</h3>
+              <p>
+                Interactive task manager separating pending and completed tasks with inline editing,
+                timestamps, live counts, empty-state messaging, and persistent browser storage.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/your-username/OIBSIP/tree/main/WebDev-L2-ToDoApp" target="_blank" rel="noopener noreferrer">
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">04 / Contact</span>
+          <h2>Let&rsquo;s Build Something Together</h2>
+          <p>
+            Feel free to reach out for internship collaborations, web development projects,
+            or feedback on my OIBSIP portfolio.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <strong>Name</strong>
+              <span>Sameer</span>
+            </div>
+            <div class="contact-item">
+              <strong>Email</strong>
+              <a href="mailto:sameer.dev@example.com">sameer.dev@example.com</a>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="social-chip">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="social-chip">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M4.98 3.5a2.48 2.48 0 1 1 0 4.96 2.48 2.48 0 0 1 0-4.96zM3 9h4v12H3V9zm7 0h3.84v1.64h.05c.54-1.01 1.84-2.08 3.79-2.08C21.74 8.56 22 11.23 22 14.7V21h-4v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94V21h-4V9z" />
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Send a Quick Message</h3>
+          <label for="senderName">Your Name</label>
+          <input type="text" id="senderName" name="senderName" placeholder="e.g., Priya Nair" required />
+
+          <label for="senderEmail">Email Address</label>
+          <input type="email" id="senderEmail" name="senderEmail" placeholder="you@example.com" required />
+
+          <label for="senderMessage">Message</label>
+          <textarea id="senderMessage" name="senderMessage" rows="4" placeholder="Tell me about your project..." required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Sameer &middot; Personal Portfolio for OASIS INFOBYTE SIP (Web Development Level 1).</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

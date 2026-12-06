@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | SecureAuth (OIBSIP Level 2)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="auth-layout">
+    <section class="auth-card" aria-labelledby="registerTitle">
+      <header class="auth-header">
+        <span class="auth-badge">OIBSIP &middot; WebDev Level 2 &middot; Task 4</span>
+        <h1 id="registerTitle">Create Account</h1>
+        <p>Passwords are salted and hashed with SHA-256 before storage.</p>
+      </header>
+
+      <form id="registerForm" class="auth-form" novalidate>
+        <div class="field-group">
+          <label for="regIdentifier">Username or Email</label>
+          <input
+            type="text"
+            id="regIdentifier"
+            name="identifier"
+            placeholder="e.g., sameer@example.com"
+            autocomplete="username"
+            required
+          />
+        </div>
+
+        <div class="field-group">
+          <label for="regPassword">Password</label>
+          <div class="password-wrap">
+            <input
+              type="password"
+              id="regPassword"
+              name="password"
+              placeholder="Minimum 8 chars &amp; 1 number"
+              autocomplete="new-password"
+              required
+            />
+            <button type="button" class="toggle-pw" data-target="regPassword">Show</button>
+          </div>
+          <small class="field-hint">Must be at least 8 characters long and include at least 1 number.</small>
+        </div>
+
+        <div class="field-group">
+          <label for="regConfirmPassword">Confirm Password</label>
+          <div class="password-wrap">
+            <input
+              type="password"
+              id="regConfirmPassword"
+              name="confirmPassword"
+              placeholder="Re-enter your password"
+              autocomplete="new-password"
+              required
+            />
+            <button type="button" class="toggle-pw" data-target="regConfirmPassword">Show</button>
+          </div>
+        </div>
+
+        <p id="registerFeedback" class="feedback" role="alert" aria-live="polite"></p>
+
+        <button type="submit" class="btn-primary">Register</button>
+      </form>
+
+      <footer class="auth-footer">
+        <p>Already registered? <a href="index.html">Back to Login</a></p>
+      </footer>
+    </section>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

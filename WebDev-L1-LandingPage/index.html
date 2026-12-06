@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoastCraft | Single-Origin Artisanal Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#hero" class="brand" aria-label="RoastCraft Home">
+        <span class="brand-mark" aria-hidden="true">RC</span>
+        <span class="brand-name">RoastCraft</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">Our Craft</a></li>
+          <li><a href="#roasts">Signature Roasts</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact" class="nav-cta">Order Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Small-Batch Micro-Lots &middot; Roasted Weekly</span>
+          <h1>Morning Rituals, Elevated to an Art Form.</h1>
+          <p class="hero-subtitle">
+            Ethically sourced from high-altitude family farms and roasted in small batches
+            every Tuesday. Delivered straight to your doorstep within 48 hours of roasting.
+          </p>
+          <div class="hero-actions">
+            <a href="#roasts" class="btn btn-primary">Explore Fresh Roasts</a>
+            <a href="#about" class="btn btn-outline">Read Our Story</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>100%</strong>
+              <span>Traceable Origin</span>
+            </div>
+            <div>
+              <strong>48 hrs</strong>
+              <span>Roast-to-Door</span>
+            </div>
+            <div>
+              <strong>4.9/5</strong>
+              <span>Member Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-card">
+            <svg viewBox="0 0 320 320" class="coffee-illustration" role="img">
+              <defs>
+                <linearGradient id="bagGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2c1f18" />
+                  <stop offset="100%" stop-color="#17100c" />
+                </linearGradient>
+                <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#c96b45" />
+                  <stop offset="100%" stop-color="#e28d66" />
+                </linearGradient>
+              </defs>
+              <circle cx="160" cy="160" r="136" fill="#f1e5d5" />
+              <circle cx="160" cy="160" r="108" fill="#e6d3bc" />
+              <rect x="92" y="64" width="136" height="192" rx="18" fill="url(#bagGrad)" />
+              <path d="M92 84 Q160 98 228 84" stroke="#c96b45" stroke-width="3" fill="none" />
+              <rect x="112" y="110" width="96" height="92" rx="10" fill="#faf6f0" />
+              <rect x="122" y="124" width="76" height="8" rx="4" fill="url(#accentGrad)" />
+              <text x="160" y="154" text-anchor="middle" fill="#1e1612" font-size="14" font-weight="700">ETHIOPIA</text>
+              <text x="160" y="172" text-anchor="middle" fill="#6e5a4f" font-size="10">YIRGACHEFFE</text>
+              <text x="160" y="190" text-anchor="middle" fill="#b85d3b" font-size="9" font-weight="600">JASMINE &bull; BERGAMOT</text>
+              <circle cx="236" cy="222" r="36" fill="#faf6f0" stroke="#c96b45" stroke-width="3" />
+              <circle cx="236" cy="222" r="24" fill="#4b2f21" />
+              <path d="M270 212 C286 212 286 232 270 232" stroke="#faf6f0" stroke-width="6" fill="none" stroke-linecap="round" />
+            </svg>
+            <div class="visual-badge">
+              <span>Current Harvest</span>
+              <strong>2026 Peak Crop</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section features-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Why RoastCraft</span>
+          <h2>Crafted for Clarity in Every Cup</h2>
+          <p>Every detail from soil elevation to grind profile is tuned to preserve natural sweetness and aroma.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">01</div>
+            <h3>Direct-Trade Sourcing</h3>
+            <p>We partner directly with smallholder estates in Ethiopia, Colombia, and Chikmagalur, paying above-fair-trade premiums.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">02</div>
+            <h3>Precision Drum Roasting</h3>
+            <p>Each micro-lot is profiled using temperature telemetry to unlock caramel, citrus, and floral notes without bitterness.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">03</div>
+            <h3>Peak-Freshness Dispatch</h3>
+            <p>Sealed in nitrogen-flushed, recyclable kraft valves the hour your beans cool so they arrive at peak degassing.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">04</div>
+            <h3>Custom Brew Guides</h3>
+            <p>Every bag includes water ratio, grind size, and temperature notes tailored for pour-over, AeroPress, or espresso.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-panel">
+          <span class="quote-mark">&ldquo;</span>
+          <p class="about-callout">
+            Great coffee shouldn&rsquo;t need syrups or heavy cream to taste memorable. When roasted with restraint,
+            terroir speaks for itself.
+          </p>
+          <p class="about-author">&mdash; Arjun Mehta, Head Roaster</p>
+        </div>
+
+        <div class="about-content">
+          <span class="eyebrow">Our Craft</span>
+          <h2>From High-Altitude Harvests to Your Pour-Over Kettle</h2>
+          <p>
+            Founded in 2021 by a team of cuppers and industrial engineers, RoastCraft started with a single 5 kg cast-iron roaster
+            and a simple rule: never warehouse roasted coffee.
+          </p>
+          <p>
+            Today, we roast strictly to order twice a week. Whether you prefer bright, tea-like washed coffees or syrupy natural
+            espressos, our tasting panel curates seasonal releases that celebrate transparent agriculture.
+          </p>
+          <ul class="about-checklist">
+            <li>Zero artificial flavourings or stale warehouse stock</li>
+            <li>100% home-compostable outer mailers and soy inks</li>
+            <li>Flexible pause, skip, or swap subscription cadence</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roasts Showcase Section -->
+    <section id="roasts" class="section roasts-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Seasonal Menu</span>
+          <h2>Signature Small-Batch Roasts</h2>
+          <p>Select whole bean or freshly ground to match your home brewer.</p>
+        </div>
+
+        <div class="roasts-grid">
+          <article class="roast-card">
+            <span class="roast-tag light">Light Roast</span>
+            <h3>Yirgacheffe Halo Beriti</h3>
+            <p class="roast-notes">Jasmine blossom, white peach, bergamot zest</p>
+            <div class="roast-meta">
+              <span>Washed &middot; 2,100m</span>
+              <strong>&#8377;640 / 250g</strong>
+            </div>
+          </article>
+
+          <article class="roast-card featured-roast">
+            <span class="roast-tag medium">Medium Roast &middot; Bestseller</span>
+            <h3>Chikmagalur Ratnagiri Estate</h3>
+            <p class="roast-notes">Roasted hazelnut, dark cacao, spiced plum</p>
+            <div class="roast-meta">
+              <span>Honey Process &middot; 1,450m</span>
+              <strong>&#8377;580 / 250g</strong>
+            </div>
+          </article>
+
+          <article class="roast-card">
+            <span class="roast-tag espresso">Espresso Omni</span>
+            <h3>Huila Velvet Crema</h3>
+            <p class="roast-notes">Brown butter, milk chocolate, sweet tangerine</p>
+            <div class="roast-meta">
+              <span>Natural &middot; 1,750m</span>
+              <strong>&#8377;620 / 250g</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Community Voices</span>
+          <h2>Loved by Home Brewers Across the Country</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p>&ldquo;The Ratnagiri Honey roast completely transformed my morning V60. Zero bitterness and an incredible hazelnut aroma.&rdquo;</p>
+            <footer>
+              <strong>Ananya Sharma</strong>
+              <span>Product Designer &middot; Bengaluru</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p>&ldquo;Knowing my beans were roasted two days before arriving makes all the difference in crema and sweetness.&rdquo;</p>
+            <footer>
+              <strong>Rohan Verma</strong>
+              <span>Software Engineer &middot; Pune</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p>&ldquo;The brew recipe cards inside each box helped me dial in my AeroPress on the very first try. Highly recommend!&rdquo;</p>
+            <footer>
+              <strong>Meera Iyer</strong>
+              <span>Architect &middot; Chennai</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section id="contact" class="section cta-section">
+      <div class="container cta-box">
+        <div>
+          <span class="eyebrow">Start Your Subscription</span>
+          <h2>Get 20% Off Your First Freshly Roasted Box</h2>
+          <p>Questions about wholesale partnerships or custom grind preferences? Reach out to our roastery team anytime.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="mailto:hello@roastcraft.example" class="btn btn-primary">Email Roastery Team</a>
+          <a href="#roasts" class="btn btn-light">View All Roasts</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#hero" class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">RC</span>
+          <span class="brand-name">RoastCraft</span>
+        </a>
+        <p class="footer-copy">Small-batch specialty coffee roasted to order with full farm-level transparency.</p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="#features">Why RoastCraft</a></li>
+          <li><a href="#about">Our Craft</a></li>
+          <li><a href="#roasts">Signature Roasts</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@roastcraft.example">hello@roastcraft.example</a></li>
+          <li><a href="#contact">Instagram &middot; @roastcraft.coffee</a></li>
+          <li><a href="#contact">LinkedIn &middot; RoastCraft Roastery</a></li>
+          <li><a href="#contact">Indiranagar, Bengaluru</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 RoastCraft Specialty Coffee. Built for OASIS INFOBYTE SIP &mdash; Web Development Level 1.</p>
+    </div>
+  </footer>
+</body>
+</html>

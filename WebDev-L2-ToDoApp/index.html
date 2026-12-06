@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow To-Do App | OIBSIP WebDev Level 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-wrapper">
+    <header class="app-header">
+      <div>
+        <span class="app-badge">OIBSIP &middot; WebDev Level 2 &middot; Task 3</span>
+        <h1>TaskFlow To-Do Manager</h1>
+        <p>Organise daily tasks with inline editing, completion tracking, timestamps, and localStorage persistence.</p>
+      </div>
+      <button type="button" id="clearCompletedBtn" class="clear-completed-btn">Clear Completed</button>
+    </header>
+
+    <section class="composer-card" aria-label="Create new task">
+      <form id="taskForm" class="task-form" novalidate>
+        <div class="input-wrap">
+          <label for="taskInput" class="sr-only">New task description</label>
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="What needs to be done today?"
+            maxlength="160"
+            autocomplete="off"
+          />
+          <button type="submit" id="addTaskBtn" class="add-btn">Add Task</button>
+        </div>
+        <p id="inputError" class="input-error" role="alert" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="lists-grid" aria-label="Task Lists">
+      <!-- Pending Tasks -->
+      <article class="list-panel">
+        <header class="panel-header">
+          <h2>Pending Tasks</h2>
+          <span class="count-pill pending-pill" id="pendingCount">0 pending</span>
+        </header>
+        <ul id="pendingList" class="task-list" aria-live="polite"></ul>
+        <p id="pendingEmpty" class="empty-state">
+          All caught up! Add a new task above to get started.
+        </p>
+      </article>
+
+      <!-- Completed Tasks -->
+      <article class="list-panel">
+        <header class="panel-header">
+          <h2>Completed Tasks</h2>
+          <span class="count-pill completed-pill" id="completedCount">0 completed</span>
+        </header>
+        <ul id="completedList" class="task-list" aria-live="polite"></ul>
+        <p id="completedEmpty" class="empty-state">
+          No completed tasks yet. Check off a pending task when it&rsquo;s done!
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

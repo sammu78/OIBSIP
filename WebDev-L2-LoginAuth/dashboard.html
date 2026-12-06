@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Protected Dashboard | SecureAuth (OIBSIP Level 2)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Early guard before rendering protected UI
+    (function () {
+      try {
+        const sessionRaw = localStorage.getItem('oibsip_auth_session_v1');
+        const session = sessionRaw ? JSON.parse(sessionRaw) : null;
+        if (!session || !session.identifier) {
+          window.location.replace('index.html');
+        }
+      } catch {
+        window.location.replace('index.html');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <main class="dashboard-layout" id="dashboardContent">
+    <section class="dashboard-card">
+      <header class="dashboard-header">
+        <div>
+          <span class="auth-badge">Protected Session Active</span>
+          <h1>Welcome, <span id="activeUserName">User</span></h1>
+          <p class="session-subtitle">You are viewing a protected dashboard route verified via session storage.</p>
+        </div>
+        <button type="button" id="logoutBtn" class="btn-logout">Logout</button>
+      </header>
+
+      <div class="info-grid">
+        <article class="info-tile">
+          <span class="tile-label">Signed-In Account</span>
+          <strong id="sessionIdentifier">&mdash;</strong>
+        </article>
+        <article class="info-tile">
+          <span class="tile-label">Password Protection</span>
+          <strong>Salted SHA-256 Hash</strong>
+        </article>
+        <article class="info-tile">
+          <span class="tile-label">Session Started</span>
+          <strong id="sessionStartedAt">&mdash;</strong>
+        </article>
+      </div>
+
+      <section class="security-note">
+        <h2>Security Verification Checklist</h2>
+        <ul>
+          <li>Plain-text passwords are never stored in <code>localStorage</code>.</li>
+          <li>Each account generates a unique cryptographic salt before hashing.</li>
+          <li>Direct visits to <code>dashboard.html</code> without an active session redirect automatically to <code>index.html</code>.</li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

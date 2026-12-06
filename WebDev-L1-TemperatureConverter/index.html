@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperature Converter | OIBSIP WebDev Level 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="converter-card" aria-labelledby="converterTitle">
+      <header class="card-header">
+        <span class="tag">OIBSIP &middot; WebDev Level 1 &middot; Task 3</span>
+        <h1 id="converterTitle">Temperature Converter</h1>
+        <p class="subtitle">
+          Convert temperatures across Celsius, Fahrenheit, and Kelvin with absolute-zero validation.
+        </p>
+      </header>
+
+      <form id="converterForm" class="converter-form" novalidate>
+        <div class="input-group">
+          <label for="tempInput">Temperature Value</label>
+          <input
+            type="text"
+            id="tempInput"
+            name="tempInput"
+            inputmode="decimal"
+            placeholder="e.g., 37 or -40.5"
+            autocomplete="off"
+          />
+          <p id="errorMessage" class="error-message" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="selectors-row">
+          <div class="input-group">
+            <label for="fromUnit">Input Unit</label>
+            <select id="fromUnit" name="fromUnit">
+              <option value="C">Celsius (&deg;C)</option>
+              <option value="F">Fahrenheit (&deg;F)</option>
+              <option value="K">Kelvin (K)</option>
+            </select>
+          </div>
+
+          <button type="button" id="swapBtn" class="swap-btn" title="Swap Input and Target Units" aria-label="Swap units">
+            &#8644;
+          </button>
+
+          <div class="input-group">
+            <label for="toUnit">Target Unit</label>
+            <select id="toUnit" name="toUnit">
+              <option value="F" selected>Fahrenheit (&deg;F)</option>
+              <option value="C">Celsius (&deg;C)</option>
+              <option value="K">Kelvin (K)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="presets-bar" aria-label="Quick temperature presets">
+          <span>Presets:</span>
+          <button type="button" class="preset-btn" data-val="0" data-unit="C">0&deg;C Freezing</button>
+          <button type="button" class="preset-btn" data-val="37" data-unit="C">37&deg;C Body</button>
+          <button type="button" class="preset-btn" data-val="100" data-unit="C">100&deg;C Boiling</button>
+          <button type="button" class="preset-btn" data-val="0" data-unit="K">0 K Abs Zero</button>
+        </div>
+
+        <div class="action-buttons">
+          <button type="submit" id="convertBtn" class="btn-primary">Convert Temperature</button>
+          <button type="button" id="resetBtn" class="btn-secondary">Clear</button>
+        </div>
+      </form>
+
+      <section class="results-section" aria-live="polite" aria-label="Conversion results">
+        <div class="primary-result" id="primaryResult">
+          <span class="result-label">Converted Result</span>
+          <strong class="result-value" id="primaryValue">&mdash;</strong>
+          <span class="result-context" id="resultContext">Enter a valid temperature and click Convert.</span>
+        </div>
+
+        <div class="all-units-grid">
+          <div class="unit-box">
+            <span class="unit-name">Celsius</span>
+            <strong class="unit-val" id="outCelsius">&mdash; &deg;C</strong>
+          </div>
+          <div class="unit-box">
+            <span class="unit-name">Fahrenheit</span>
+            <strong class="unit-val" id="outFahrenheit">&mdash; &deg;F</strong>
+          </div>
+          <div class="unit-box">
+            <span class="unit-name">Kelvin</span>
+            <strong class="unit-val" id="outKelvin">&mdash; K</strong>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
