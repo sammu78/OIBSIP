@@ -13,6 +13,7 @@ This repository contains completed tasks for the **OASIS INFOBYTE SIP — Web De
 | Level 2 | Task 2 · Tribute Page | [WebDev-L2-TributePage](./WebDev-L2-TributePage/) | HTML5, CSS3 |
 | Level 2 | Task 3 · To-Do Web App | [WebDev-L2-ToDoApp](./WebDev-L2-ToDoApp/) | HTML5, CSS3, Vanilla JS + localStorage |
 | Level 2 | Task 4 · Login Authentication System | [WebDev-L2-LoginAuth](./WebDev-L2-LoginAuth/) | HTML5, CSS3, Vanilla JS + SHA-256 + localStorage |
+| Level 3 | Task 1 · Pizza Delivery Full-Stack App | [WebDev-L3-PizzaDeliveryApp](./WebDev-L3-PizzaDeliveryApp/) | React, Node.js, Express, MongoDB, Socket.IO, Razorpay (Test Mode) |
 
 ## How to Run Locally
 
